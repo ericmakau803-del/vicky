@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Vicky Salon</title>
+    <style>
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.02); } 100% { transform: scale(1); } }
+        
+        body { 
+            margin: 0; font-family: 'Poppins', sans-serif; color: white;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=1600');
+            background-size: cover; min-height: 100vh;
+        }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 50px; }
+        .card { 
+            background: rgba(255,105,180,0.15); border: 1px solid #ff69b4; 
+            padding: 30px; border-radius: 15px; text-align: center; animation: pulse 3s infinite;
+        }
+        .card h3 { margin: 0 0 10px 0; }
+        .card a { color: #ff69b4; font-weight: bold; text-decoration: none; border: 1px solid #ff69b4; padding: 5px 10px; border-radius: 5px; }
+        .card a:hover { background: #ff69b4; color: white; }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; margin-top: 40px;">Lookbook</h1>
+    <div class="grid">
+        <div class="card"><h3>Knotless Braids</h3><a href="https://pinterest.com">See Looks</a></div>
+        <div class="card"><h3>Cornrows</h3><a href="https://pinterest.com">See Looks</a></div>
+        <div class="card"><h3>Nail Designs</h3><a href="https://pinterest.com">See Looks</a></div>
+    </div>
+    <div style="text-align: center;"><a href="index.html" style="color: white; text-decoration: none;">← Home</a></div>
+</body>
+</html>

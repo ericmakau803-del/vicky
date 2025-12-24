@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prices | Vicky Salon</title>
+    <style>
+        @keyframes slideIn { from { transform: translateX(-100px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        
+        body { 
+            margin: 0; font-family: 'Poppins', sans-serif; color: white;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1600');
+            background-size: cover; min-height: 100vh;
+        }
+        .menu-box { max-width: 600px; margin: 100px auto; padding: 40px; background: rgba(255,255,255,0.1); backdrop-filter: blur(15px); border-radius: 20px; }
+        h2 { color: #ff69b4; text-align: center; }
+        .item { 
+            display: flex; justify-content: space-between; padding: 15px; 
+            border-bottom: 1px solid rgba(255,255,255,0.2); animation: slideIn 0.8s ease-out forwards; 
+        }
+        .item:nth-child(2) { animation-delay: 0.2s; }
+        .item:nth-child(3) { animation-delay: 0.4s; }
+        .price { color: #ff69b4; font-weight: bold; }
+        .back { display: block; text-align: center; margin-top: 20px; color: #aaa; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="menu-box">
+        <h2>Service Menu</h2>
+        <div class="item"><span>Braids</span> <span class="price">Ksh 2,000</span></div>
+        <div class="item"><span>Nails (Gel/Art)</span> <span class="price">Ksh 1,500</span></div>
+        <div class="item"><span>Wig Installation</span> <span class="price">Ksh 1,200</span></div>
+        <a href="index.html" class="back">← Back to Home</a>
+    </div>
+</body>
+</html>
